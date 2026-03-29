@@ -1,0 +1,23 @@
+
+.func-card.data-v-899106da {
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.05);
+  margin-bottom: 20rpx;
+}
+.icon.data-v-899106da {
+  width: 48rpx;
+  height: 48rpx;
+  margin-bottom: -10rpx;
+}
+.title.data-v-899106da {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin: 20rpx;
+}
+.desc.data-v-899106da {
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: #888;
+}

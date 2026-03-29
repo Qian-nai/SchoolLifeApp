@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "func-card-r-e-s23057": "../../../FuncCardRES23057/FuncCardRES23057"
+  }
+}

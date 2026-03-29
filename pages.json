@@ -1,0 +1,101 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/loginRES23057/loginRES23057",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/Welcome/WelcomeRES23057",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/index/indexRES23057/indexRES23057",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/profileRES23057/profileRES23057",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/newsRES23057/newsRES23057",
+			"style": {
+				"navigationBarTitleText": "新闻"
+			}
+		},
+		{
+			"path": "pages/newsRES23057/newsDetailRES23057",
+			"style": {
+				"navigationBarTitleText": "新闻详情"
+			}
+		},
+		{
+			"path": "pages/registerRES23057/registerRES23057",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "FuncCardRES23057/FuncCardRES23057",
+			"style": {
+				"navigationBarTitleText": "组件"
+			}
+		},
+		{
+			"path": "pages/todolistRES23057/todolistRES23057",
+			"style": {
+				"navigationBarTitleText": "待办事项"
+			}
+		}
+		
+	
+	],
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#3cc51f",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		
+		"list": [
+			{
+				"pagePath": "pages/index/indexRES23057/indexRES23057",
+				"text": "首页", 
+				"iconPath": "/static/icons/icon_jvjud51bmpq/home.png",
+				"selectedIconPath": "/static/icons/icon_jvjud51bmpq/home-filling.png"
+			},
+			{
+				"pagePath": "pages/newsRES23057/newsRES23057",
+				"text": "新闻",
+				"iconPath": "/static/icons/icon_jvjud51bmpq/comment.png",
+				"selectedIconPath": "/static/icons/icon_jvjud51bmpq/comment-filling.png"
+			},
+			{
+				"pagePath": "pages/todolistRES23057/todolistRES23057",
+				"text": "待办事项",
+				"iconPath": "/static/icons/icon_jvjud51bmpq/notification.png",
+				"selectedIconPath": "/static/icons/icon_jvjud51bmpq/notification-filling.png"
+			},
+			{
+				"pagePath": "pages/profileRES23057/profileRES23057",
+				"text": "个人中心",
+				"iconPath": "/static/icons/icon_jvjud51bmpq/user.png",
+				"selectedIconPath": "/static/icons/icon_jvjud51bmpq/user-filling.png"
+      		}
+			
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

@@ -1,0 +1,28 @@
+
+.detail-page {
+  padding: 24rpx;
+}
+.detail-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 16rpx;
+}
+.detail-meta {
+  font-size: 24rpx;
+  color: #888;
+  margin-bottom: 24rpx;
+}
+.detail-meta text {
+  margin-right: 20rpx;
+}
+.detail-content {
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.6;
+}
+.detail-author {
+  font-size: 24rpx;
+  color: #555;
+  margin-top: 40rpx;
+  display: block;
+}

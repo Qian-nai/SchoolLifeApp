@@ -1,0 +1,1 @@
+<view class="func-card data-v-899106da" bindtap="{{f}}"><image wx:if="{{a}}" src="{{b}}" class="icon data-v-899106da"/><text class="title data-v-899106da">{{c}}</text><text wx:if="{{d}}" class="desc data-v-899106da">{{e}}</text></view>

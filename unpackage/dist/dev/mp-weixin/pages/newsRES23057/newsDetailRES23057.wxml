@@ -1,0 +1,1 @@
+<view class="detail-page"><view class="detail-title">{{a}}</view><view class="detail-meta"><text class="detail-category">{{b}}</text><text class="detail-time">{{c}}</text></view><view class="detail-content"><text>{{d}}</text></view><view><text class="detail-author">{{e}}</text></view></view>

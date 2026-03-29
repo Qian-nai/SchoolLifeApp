@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="text-center">
+    <view class="header-area">
+      <image src="{{a}}" class="logo"></image><text class="header-title">校园生活服务平台</text>
+    </view>
+  </view>
+  <view class="login-box"><text class="login-title">用户登录</text><input class="input-field" type="number" placeholder="请输入手机号" value="{{b}}" bindinput="{{c}}"></input>
+    <view class="password-row">
+      <block wx:if="{{r0}}"><input class="input-field" type="{{d}}" placeholder="请输入密码" value="{{e}}" bindinput="{{f}}"></input></block>
+      <uni-icons wx:if="{{h}}" class="password-icon" bindclick="{{g}}" u-i="00b3afa4-0" bind:__l="__l" u-p="{{h}}"></uni-icons>
+    </view><button class="login-button" bindtap="{{i}}">登录</button>
+  </view>
+  <view class="text-center" style="margin-top:40rpx"><text>还没有账号？</text><text style="color:#007AFF;cursor:pointer" bindtap="{{j}}">注册新账号</text></view>
+</view>

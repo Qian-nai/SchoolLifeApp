@@ -1,0 +1,77 @@
+
+.todo-page {
+    padding: 30rpx;
+}
+.box {
+    display: flex;
+    align-items: center;
+    margin-top: 20rpx;
+}
+.todolist-input {
+    flex: 1;
+    padding: 20rpx;
+    border: 1rpx solid #cccccc;
+    border-radius: 10rpx;
+    font-size: 28rpx;
+}
+.add-button {
+    margin-left: 20rpx;
+    padding: 20rpx 40rpx;
+    background-color: #007AFF;
+    color: #ffffff;
+    font-size: 28rpx;
+    border: none;
+    border-radius: 10rpx;
+}
+.list-box {
+    margin-top: 30rpx;
+}
+.todo-item {
+    padding: 20rpx 10rpx;
+    border-bottom: 1rpx solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.todo-left {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+.checkbox {
+    width: 32rpx;
+    height: 32rpx;
+    border-radius: 16rpx;
+    border: 1rpx solid #cccccc;
+    margin-right: 16rpx;
+    align-items: center;
+    justify-content: center;
+}
+.checkbox.checked {
+    background-color: #007AFF;
+    border-color: #007AFF;
+}
+.check-icon {
+    font-size: 24rpx;
+    color: #ffffff;
+}
+.todo-text {
+    font-size: 28rpx;
+    color: #333333;
+}
+.todo-text-done {
+    text-decoration: line-through;
+    color: #aaaaaa;
+}
+.delete-button {
+    margin-left: 20rpx;
+}
+.empty-tip {
+    margin-top: 60rpx;
+    align-items: center;
+    justify-content: center;
+}
+.empty-tip text {
+    font-size: 26rpx;
+    color: #999999;
+}
